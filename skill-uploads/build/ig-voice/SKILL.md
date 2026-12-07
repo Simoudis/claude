@@ -72,3 +72,11 @@ replace its defaults:
 - **Stories:** optional, not daily.
 - **@simoudis:** plan from the positions and photography series in
   `voices/simoudis.md`; mostly carousels and images, rarely video.
+
+## Visual references
+
+`references/visual-references.md` records what John's primary inspirations
+look like (Fortuny, Roversi, Kertész, Leiter, Magritte, FMR, The World of
+Interiors and the rest), so no browsing is needed. Read it when critiquing,
+sequencing or describing images for `@simoudis`. The `john-simoudis-brand`
+skill remains the authority on why each reference matters.

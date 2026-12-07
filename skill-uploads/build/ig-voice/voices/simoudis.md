@@ -9,6 +9,11 @@ Every skill in the Instagram pack reads this file. Seeded from the
 `john-simoudis-brand` skill and four answers given on 2026-10-19. Anything
 marked TODO is unknown and must not be guessed by a skill.
 
+**Visual references:** what John's primary inspirations look like (Fortuny,
+Roversi, Kertész, Leiter, Magritte, FMR, The World of Interiors and the
+rest) is recorded offline in `references/visual-references.md` in the ig-voice
+skill. Read it when critiquing, sequencing or describing images.
+
 ## How this file overrides the pack
 
 The pack is built for growth accounts: hook formulas, keyword CTAs, follow
